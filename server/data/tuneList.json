@@ -242,8 +242,8 @@
     "title": "Bubamara",
     "description": "2/4, Cm",
     "hasChords": true,
-    "tunesOfTheWeek": false,
-    "upNextTunes": true
+    "tunesOfTheWeek": true,
+    "upNextTunes": false
   },
   {
     "id": "butterfly",
@@ -774,6 +774,14 @@
     "hasChords": true,
     "tunesOfTheWeek": false,
     "upNextTunes": false
+  },
+  {
+    "id": "history-man",
+    "title": "History Man",
+    "description": "4/4, G",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": true
   },
   {
     "id": "holly-bush",
@@ -1800,7 +1808,7 @@
     "title": "Tour de Taille",
     "description": "3/4, G",
     "hasChords": true,
-    "tunesOfTheWeek": true,
+    "tunesOfTheWeek": false,
     "upNextTunes": false
   },
   {

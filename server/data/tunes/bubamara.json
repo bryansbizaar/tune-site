@@ -2,9 +2,13 @@
   "id": "bubamara",
   "title": "Bubamara",
   "description": "From the movie Crna mačka, beli mačor (Black Cat, White Cat).",
-  "sheetMusicFile": "/images/sheetmusic/bubamara.png",
-  "chords": "/images/chords/bubamara-chords.png",
+  "sheetMusicFile": "/images/sheetmusic/bubamara-2.png",
+  "versions": ["/images/sheetmusic/bubamara.png"],
+  "versionDescriptions": ["Cm is the original key."],
+  "chords": "/images/chords/bubamara-chords-2.png",
+  "chordVersions": ["/images/chords/bubamara-chords.png"],
   "chordsDescription": "",
+  "chordVersionDescriptions": ["Chords in the original key of Cm"],
   "spotifyTrackId": "6lFMUE3wCWMxw63N0GKeUJ",
   "youtubeTrackId": ""
 }

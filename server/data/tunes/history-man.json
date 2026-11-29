@@ -1,0 +1,14 @@
+{
+  "id": "history-man",
+  "title": "History Man",
+  "description": "",
+  "sheetMusicFile": "/images/sheetmusic/history-man.png",
+  "versions": ["/images/sheetmusic/history-man-2.png"],
+  "versionDescriptions": [
+    "Here's a version with some variations and more complex chords."
+  ],
+  "chords": "/images/chords/history-man-chords.png",
+  "chordsDescription": "",
+  "spotifyTrackId": "",
+  "youtubeTrackId": "He6SdbpiCCs"
+}
