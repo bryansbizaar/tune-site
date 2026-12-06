@@ -242,7 +242,7 @@
     "title": "Bubamara",
     "description": "2/4, Cm",
     "hasChords": true,
-    "tunesOfTheWeek": true,
+    "tunesOfTheWeek": false,
     "upNextTunes": false
   },
   {
@@ -624,6 +624,14 @@
     "upNextTunes": false
   },
   {
+    "id": "for-the-sake-of-my-brothers-and-friends",
+    "title": "For The Sake of My Brothers and Friends",
+    "description": "Waltz, Em",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": true
+  },
+  {
     "id": "foxhunter",
     "title": "The Foxhunter",
     "description": "Slip Jig, D",
@@ -780,8 +788,8 @@
     "title": "History Man",
     "description": "4/4, G",
     "hasChords": true,
-    "tunesOfTheWeek": false,
-    "upNextTunes": true
+    "tunesOfTheWeek": true,
+    "upNextTunes": false
   },
   {
     "id": "holly-bush",
