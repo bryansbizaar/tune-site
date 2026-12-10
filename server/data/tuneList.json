@@ -1640,6 +1640,16 @@
     "upNextTunes": false
   },
   {
+    "id": "ships-are-sailing",
+    "title": "The Ships Are Sailing (v10)",
+    "description": "Reel, Em",
+    "hasExternalLink": true,
+    "externalLinkUrl": "https://thesession.org/tunes/543",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": false
+  },
+  {
     "id": "sirto",
     "title": "Širto",
     "description": "7/8, D",
