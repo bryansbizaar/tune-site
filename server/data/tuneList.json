@@ -628,8 +628,8 @@
     "title": "For The Sake of My Brothers and Friends",
     "description": "Waltz, Em",
     "hasChords": true,
-    "tunesOfTheWeek": false,
-    "upNextTunes": true
+    "tunesOfTheWeek": true,
+    "upNextTunes": false
   },
   {
     "id": "foxhunter",
@@ -788,7 +788,7 @@
     "title": "History Man",
     "description": "4/4, G",
     "hasChords": true,
-    "tunesOfTheWeek": true,
+    "tunesOfTheWeek": false,
     "upNextTunes": false
   },
   {
@@ -1098,6 +1098,14 @@
     "upNextTunes": false
   },
   {
+    "id": "loudia",
+    "title": "Loudia",
+    "description": "2/4, C",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": true
+  },
+  {
     "id": "lounge-bar",
     "title": "Da Lounge Bar",
     "description": "Jig, D",
@@ -1329,6 +1337,14 @@
     "description": "Reel, D mix",
     "hasChords": true,
     "tunesOfTheWeek": false,
+    "upNextTunes": false
+  },
+  {
+    "id": "oreaga",
+    "title": "Oreaga",
+    "description": "6/8, Em",
+    "hasChords": true,
+    "tunesOfTheWeek": true,
     "upNextTunes": false
   },
   {
@@ -1786,6 +1802,14 @@
     "hasChords": true,
     "tunesOfTheWeek": false,
     "upNextTunes": false
+  },
+  {
+    "id": "those-were-the-days",
+    "title": "Those Were The Days",
+    "description": "2/4, Gm",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": true
   },
   {
     "id": "tolanga",

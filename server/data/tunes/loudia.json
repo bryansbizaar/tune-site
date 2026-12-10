@@ -1,0 +1,12 @@
+{
+  "id": "loudia",
+  "title": "Loudia",
+  "description": "",
+  "sheetMusicFile": "/images/sheetmusic/loudia.png",
+  "versions": ["/images/sheetmusic/loudia-2.png"],
+  "versionDescriptions": ["And a version with chords..."],
+  "chords": "/images/chords/loudia-chords.png",
+  "chordsDescription": "",
+  "spotifyTrackId": "0NUrVfA41NJrlvPJRZqsxx",
+  "youtubeTrackId": ""
+}
