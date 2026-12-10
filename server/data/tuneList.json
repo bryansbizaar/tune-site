@@ -860,14 +860,6 @@
     "upNextTunes": false
   },
   {
-    "id": "icelandic-tune",
-    "title": "Icelandic Tune",
-    "description": "2/4, Dm",
-    "hasChords": true,
-    "tunesOfTheWeek": false,
-    "upNextTunes": false
-  },
-  {
     "id": "icelandic-waltz",
     "title": "Icelandic Waltz",
     "description": "Waltz, Dm",
@@ -1027,6 +1019,14 @@
     "id": "l'air-mignonne",
     "title": "L'air Mignonne",
     "description": "Polka, A",
+    "hasChords": true,
+    "tunesOfTheWeek": false,
+    "upNextTunes": false
+  },
+  {
+    "id": "lanna-villes-schottis",
+    "title": "Lanna Villes Schottis",
+    "description": "Schottis, Dm",
     "hasChords": true,
     "tunesOfTheWeek": false,
     "upNextTunes": false
